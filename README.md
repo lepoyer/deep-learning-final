@@ -1,1 +1,15 @@
-# deep-learning-final
+# deep-learning-final 딥러닝 기말 대체 과제
+
+## 필요한 패키지
+- torch
+- scikit-learn
+
+## 노트북 셀 실행 순서
+final.ipynb를 위에서부터 아래로 차례로 실행하면 됩니다.
+
+1. 데이터 준비, 모델 정의, 초기 가중치 저장
+2. 실험 A
+3. 실험 B
+4. 실험 C
+5. A, B, C 각 실험의 테스트 정확도
+6. pdf에 있던 5번 항목 - 조건을 변경하여 실험하는 코드임
